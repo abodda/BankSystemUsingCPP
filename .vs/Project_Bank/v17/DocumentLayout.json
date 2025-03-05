@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ABODA\\Downloads\\Project_Bank\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{460E4459-30E1-454A-9897-C14C6BE9F8F5}|Project_Bank\\Project_Bank.vcxproj|C:\\Users\\ABODA\\Downloads\\Project_Bank\\Project_Bank\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{460E4459-30E1-454A-9897-C14C6BE9F8F5}|Project_Bank\\Project_Bank.vcxproj|solutionrelative:Project_Bank\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Users\\ABODA\\Downloads\\Project_Bank\\Project_Bank\\Source.cpp",
+              "RelativeDocumentMoniker": "Project_Bank\\Source.cpp",
+              "ToolTip": "C:\\Users\\ABODA\\Downloads\\Project_Bank\\Project_Bank\\Source.cpp",
+              "RelativeToolTip": "Project_Bank\\Source.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-05T12:44:16.225Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
