@@ -1,38 +1,38 @@
 # Bank System Using C++
 
-مشروع تعليمي لبناء نظام بنكي يعمل من خلال سطر الأوامر، باستخدام **C++**. يقدّم المشروع هيكلًا أوليًا لتسجيل الدخول والتنقل بين وظائف إدارة العملاء والمعاملات، ويمكن تطويره لاحقًا لإضافة التخزين الفعلي والعمليات البنكية.
+An educational console application built with **C++**. It provides a starting point for a banking system, with a login screen and a menu for client management and transactions.
 
-> **حالة المشروع:** نسخة أولية قيد التطوير. تسجيل الدخول والقوائم متاحان، بينما وظائف إدارة العملاء والمعاملات الحالية تعرض رسائل مؤقتة ولا تنفّذ عمليات فعلية.
+> **Project status:** This is an early-stage prototype. Login and menu navigation are implemented, but the client-management and transaction actions currently display placeholder messages and do not perform real operations.
 
-## الوظائف الموجودة
+## Features
 
-- شاشة تسجيل دخول تتحقق من بيانات تجريبية ثابتة.
-- قائمة رئيسية تتضمن خيارات عرض العملاء وإضافتهم وتعديلهم وحذفهم والبحث عنهم وإعادة ضبط القائمة.
-- مدخل إلى قائمة المعاملات.
-- خيار لتسجيل الخروج أو إنهاء البرنامج.
+- Login screen with hardcoded demo credentials.
+- Main menu with options to list, add, delete, update, find, and reset clients.
+- A menu entry for transactions.
+- Options to log out or quit the application.
 
-### بيانات الدخول التجريبية
+### Demo login
 
-- **اسم المستخدم:** `Admin`
-- **كلمة المرور:** `123`
+- **Username:** `Admin`
+- **Password:** `123`
 
-هذه البيانات مكتوبة داخل الكود لأغراض التجربة فقط. لا تستخدمها أو هذا البرنامج للتعامل مع حسابات أو أموال حقيقية.
+These credentials are hardcoded for demonstration purposes only. Do not use this application to manage real accounts or money.
 
-## متطلبات التشغيل
+## Requirements
 
 - Windows
-- Visual Studio 2022 مع تثبيت **Desktop development with C++** وWindows SDK
-- مجموعة أدوات MSVC v143 (المحددة في إعدادات المشروع)
+- Visual Studio 2022 with **Desktop development with C++** and a Windows SDK installed
+- MSVC v143 toolset (specified in the project configuration)
 
-## البناء والتشغيل
+## Build and run
 
-1. افتح `Project_Bank.sln` باستخدام Visual Studio.
-2. اختر إعداد البناء `Debug` والمنصة `x64` (أو منصة مدعومة أخرى).
-3. ابنِ الحل عبر **Build > Build Solution**.
-4. شغّل المشروع من **Debug > Start Without Debugging**.
-5. أدخل بيانات الدخول التجريبية، ثم اختر رقمًا من القائمة.
+1. Open `Project_Bank.sln` in Visual Studio.
+2. Select the `Debug` configuration and `x64` platform (or another supported platform).
+3. Build the solution using **Build > Build Solution**.
+4. Run it using **Debug > Start Without Debugging**.
+5. Enter the demo credentials and choose an option from the main menu.
 
-## هيكل المشروع
+## Project structure
 
 ```text
 .
@@ -42,8 +42,8 @@
     └── Source.cpp
 ```
 
-## ملاحظات تقنية
+## Notes
 
-- التطبيق موجّه للطرفية ويستخدم أوامر Windows لمسح الشاشة والإيقاف المؤقت.
-- لا توجد حاليًا قاعدة بيانات أو آلية لحفظ بيانات العملاء.
-- المشروع نقطة بداية تعليمية، وليس نظامًا مصرفيًا جاهزًا للاستخدام الفعلي.
+- The application is designed for a Windows console and uses Windows commands to clear the screen and pause execution.
+- Client data is not currently stored in a database or persisted between runs.
+- This project is an educational starting point, not production-ready banking software.
